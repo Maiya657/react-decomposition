@@ -10,7 +10,7 @@ import Program from './components/TvProgram/TvProgram';
 import type { Program as ProgramType } from './components/TvProgram/TvProgram';
 import Weather from './components/Weather/Weather';
 import type { Weather as WeatherType } from './components/Weather/Weather';
-import { WeatherCondition } from './mappers/weather';
+import { WeatherCondition } from "./components/Weather/conditions";
 
 function App() {
   const siteSettings: {

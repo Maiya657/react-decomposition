@@ -1,10 +1,4 @@
-export enum WeatherCondition {
-  Sunny = 1,
-  Cloudy,
-  Rainy,
-  Storm,
-  Snowy,
-};
+import { WeatherCondition } from "../components/Weather/conditions";
 
 export const WeatherConditionMapper = (cond: WeatherCondition): React.ReactNode => {
   switch (cond) {

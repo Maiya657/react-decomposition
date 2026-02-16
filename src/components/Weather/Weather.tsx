@@ -1,4 +1,5 @@
-import { WeatherConditionMapper, type WeatherCondition } from "../../mappers/weather";
+import { WeatherConditionMapper } from "../../mappers/weather";
+import type { WeatherCondition } from "./conditions";
 
 type Props = {
   weather: Weather;
