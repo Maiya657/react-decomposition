@@ -1,0 +1,101 @@
+a {
+  text-decoration: none;
+  color: rgb(4, 116, 207);
+}
+
+div {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.columnContainer {
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mainConteiner {
+  width: 1000px;
+  flex-direction: column;
+  padding: 20px;
+  gap: 30px;
+}
+
+.rowContainer {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  padding: 5px;
+  gap: 20px;
+}
+
+.shortBlock {
+  border: 1px solid rgb(240, 220, 220);
+  padding: 3px;
+}
+
+.shortBlockIcon {
+  width: 5%;
+  border: 1px solid rgb(240, 220, 220);
+  padding: 3px;
+}
+
+.search {
+  justify-content: space-between;
+}
+
+form {
+  width: 80%;
+  padding: 3px;
+}
+
+img {
+  width: 100%;
+}
+
+input {
+  width: 85%;
+  margin-right: 20px;
+}
+
+.logoClass {
+  width: 10%;
+}
+
+.wrapContainer {
+  justify-content: space-between;
+}
+
+.weatherActual {
+  font-size: 32px;
+  align-items: center;
+  flex-direction: row;
+}
+
+.weatherTemperature {
+  margin-left: 10px;
+}
+
+.weatherDetails {
+  flex-direction: column;
+}
+
+.popularContainer {
+  flex-direction: column;
+}
+
+.programContainer {
+  flex-direction: column;
+}
+
+.offers {
+  width: 30%;
+}
+
+.timeProgram {
+  width: 35%;
+}
+
+.tvChannel {
+  color: rgb(168, 164, 164);
+}
